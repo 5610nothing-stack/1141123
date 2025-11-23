@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>教學訓練計畫主持人工作坊 ✨</title>
+    <!-- 載入 Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* 設定字體為 Inter (或任何無襯線字體) */
+        body {
+            font-family: 'Inter', sans-serif;
+            min-height: 100vh;
+        }
+
+        /* 自訂紫色漸層背景 */
+        .cool-gradient-bg {
+            background: linear-gradient(135deg, #4c2c7e 0%, #6a0578 50%, #8f00ff 100%);
+        }
+
+        /* 卡片自訂陰影 */
+        .cool-card {
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(8px);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        }
+    </style>
+</head>
+<body class="cool-gradient-bg flex items-center justify-center p-4 md:p-8">
+
+    <!-- 主內容卡片容器 -->
+    <div class="cool-card w-full max-w-4xl mx-auto rounded-3xl p-6 md:p-12 lg:p-16 space-y-10 border-4 border-fuchsia-400/50 transform transition duration-500 hover:scale-[1.01]">
+        
+        <!-- 標題區 -->
+        <header class="text-center space-y-2">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-purple-900 leading-tight tracking-wider">
+                教學訓練計畫主持人工作坊
+            </h1>
+            <p class="text-xl md:text-2xl text-fuchsia-600 font-semibold flex items-center justify-center">
+                ✨ 讓您的教學計畫酷起來！ ✨
+            </p>
+        </header>
+
+        <!-- 活動資訊區 -->
+        <section class="bg-purple-100/70 p-6 rounded-2xl border-l-4 border-purple-500 shadow-inner">
+            <h2 class="text-2xl font-bold text-purple-700 mb-4 flex items-center">
+                <span class="mr-3 text-3xl">🚀</span> 活動資訊 (Activity Info)
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-lg text-gray-700">
+                <p class="flex items-center"><span class="mr-2 text-xl">📅</span> **日期:** 2026/01/25</p>
+                <p class="flex items-center"><span class="mr-2 text-xl">⏰</span> **時間:** 9:00 ~ 16:00</p>
+                <p class="md:col-span-1 lg:col-span-1 flex items-start"><span class="mr-2 text-xl mt-0.5">📍</span> **地點:** 奇美醫院第五醫療大樓6樓563會議室</p>
+            </div>
+        </section>
+
+        <!-- 報名表單區 -->
+        <form id="registrationForm" class="space-y-6">
+            <h2 class="text-2xl font-bold text-purple-700 mb-6 flex items-center border-b pb-2 border-fuchsia-200">
+                <span class="mr-3 text-3xl">📝</span> 立即報名 (Register Now)
+            </h2>
+
+            <!-- 基礎資訊 -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="space-y-1">
+                    <label for="name" class="block text-sm font-medium text-gray-700 flex items-center">姓名 <span class="text-red-500 ml-1">*</span></label>
+                    <input type="text" id="name" name="name" placeholder="請輸入您的姓名" required class="w-full p-3 border border-gray-300 rounded-lg focus:ring-fuchsia-500 focus:border-fuchsia-500 transition duration-150">
+                </div>
+                <div class="space-y-1">
+                    <label for="institution" class="block text-sm font-medium text-gray-700 flex items-center">機構名 <span class="text-red-500 ml-1">*</span></label>
+                    <input type="text" id="institution" name="institution" placeholder="您服務的機構名稱" required class="w-full p-3 border border-gray-300 rounded-lg focus:ring-fuchsia-500 focus:border-fuchsia-500 transition duration-150">
+                </div>
+                <div class="space-y-1">
+                    <label for="title" class="block text-sm font-medium text-gray-700 flex items-center">職稱 <span class="text-red-500 ml-1">*</span></label>
+                    <input type="text" id="title" name="title" placeholder="您的職務名稱" required class="w-full p-3 border border-gray-300 rounded-lg focus:ring-fuchsia-500 focus:border-fuchsia-500 transition duration-150">
+                </div>
+                
+                <!-- 負責職類下拉式選單 -->
+                <div class="space-y-1">
+                    <label for="profession" class="block text-sm font-medium text-gray-700 flex items-center">負責的職類 <span class="text-red-500 ml-1">*</span></label>
+                    <select id="profession" name="profession" required class="w-full p-3 border border-gray-300 rounded-lg focus:ring-fuchsia-500 focus:border-fuchsia-500 transition duration-150 appearance-none bg-white">
+                        <option value="" disabled selected>請選擇負責的職類 🧑‍⚕️</option>
+                        <option value="藥事">藥事</option>
+                        <option value="醫事放射">醫事放射</option>
+                        <option value="醫事檢驗">醫事檢驗</option>
+                        <option value="護理">護理</option>
+                        <option value="營養">營養</option>
+                        <option value="呼吸治療">呼吸治療</option>
+                        <option value="聽力">聽力</option>
+                        <option value="物理治療">物理治療</option>
+                        <option value="職能治療">職能治療</option>
+                        <option value="臨床心理">臨床心理</option>
+                        <option value="語言治療">語言治療</option>
+                        <option value="其他">其他</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- 狀態/參與方式 (Radio Groups) -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- 擔任計畫主持人狀態 -->
+                <fieldset class="space-y-3 p-4 border border-purple-300 rounded-xl bg-purple-50">
+                    <legend class="text-sm font-medium text-gray-700 mb-2 flex items-center">
+                        <span class="mr-2 text-xl">💡</span> 您目前是否擔任教學訓練計畫主持人 <span class="text-red-500 ml-1">*</span>
+                    </legend>
+                    <div class="flex space-x-6">
+                        <label class="flex items-center text-gray-800 cursor-pointer">
+                            <input type="radio" name="isDirector" value="是" required class="form-radio h-4 w-4 text-fuchsia-600 border-gray-300 focus:ring-fuchsia-500">
+                            <span class="ml-2">是 (Yes)</span>
+                        </label>
+                        <label class="flex items-center text-gray-800 cursor-pointer">
+                            <input type="radio" name="isDirector" value="否" class="form-radio h-4 w-4 text-fuchsia-600 border-gray-300 focus:ring-fuchsia-500">
+                            <span class="ml-2">否 (No)</span>
+                        </label>
+                    </div>
+                </fieldset>
+
+                <!-- 參與方式 -->
+                <fieldset class="space-y-3 p-4 border border-purple-300 rounded-xl bg-purple-50">
+                    <legend class="text-sm font-medium text-gray-700 mb-2 flex items-center">
+                        <span class="mr-2 text-xl">💻</span> 您預計以何種方式參與 <span class="text-red-500 ml-1">*</span>
+                    </legend>
+                    <div class="flex space-x-6">
+                        <label class="flex items-center text-gray-800 cursor-pointer">
+                            <input type="radio" name="participation" value="實體" required class="form-radio h-4 w-4 text-fuchsia-600 border-gray-300 focus:ring-fuchsia-500">
+                            <span class="ml-2">實體 (In-person) 🧑‍🤝‍🧑</span>
+                        </label>
+                        <label class="flex items-center text-gray-800 cursor-pointer">
+                            <input type="radio" name="participation" value="線上" class="form-radio h-4 w-4 text-fuchsia-600 border-gray-300 focus:ring-fuchsia-500">
+                            <span class="ml-2">線上 (Online) 🌐</span>
+                        </label>
+                    </div>
+                </fieldset>
+            </div>
+
+            <!-- 聯絡資訊 -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="space-y-1">
+                    <label for="email" class="block text-sm font-medium text-gray-700 flex items-center">Email <span class="text-red-500 ml-1">*</span></label>
+                    <input type="email" id="email" name="email" placeholder="您的電子郵件地址" required class="w-full p-3 border border-gray-300 rounded-lg focus:ring-fuchsia-500 focus:border-fuchsia-500 transition duration-150">
+                </div>
+                <div class="space-y-1">
+                    <label for="phone" class="block text-sm font-medium text-gray-700 flex items-center">聯繫電話 <span class="text-red-500 ml-1">*</span></label>
+                    <input type="tel" id="phone" name="phone" placeholder="例如: 09XX-XXXXXX" required class="w-full p-3 border border-gray-300 rounded-lg focus:ring-fuchsia-500 focus:border-fuchsia-500 transition duration-150">
+                </div>
+            </div>
+            
+            <!-- 送出按鈕 -->
+            <div class="pt-4 text-center">
+                <button type="submit" class="w-full md:w-1/2 p-4 text-lg font-bold text-white rounded-xl shadow-lg 
+                                           bg-fuchsia-600 hover:bg-fuchsia-700 
+                                           transition duration-300 transform hover:scale-105 
+                                           focus:outline-none focus:ring-4 focus:ring-fuchsia-300 
+                                           flex items-center justify-center mx-auto">
+                    <span class="text-2xl mr-2">✅</span> 提交報名表單 (Submit Registration)
+                </button>
+            </div>
+        </form>
+
+        <!-- 報名成功/失敗訊息 Modal (隱藏) -->
+        <div id="successMessage" class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center p-4 z-50">
+            <div class="bg-white p-8 rounded-2xl shadow-2xl text-center max-w-sm w-full transform scale-100 transition duration-300">
+                <span class="text-6xl mb-4 block">🎉</span>
+                <h3 class="text-2xl font-bold text-green-600 mb-3">報名成功！</h3>
+                <p class="text-gray-600 mb-5">感謝您的報名，期待在工作坊與您相見！</p>
+                <button onclick="hideModal()" class="bg-green-500 text-white px-6 py-2 rounded-lg hover:bg-green-600 transition">
+                    確認
+                </button>
+            </div>
+        </div>
+
+        <!-- 主辦單位資訊 -->
+        <footer class="text-center pt-8 border-t border-purple-200">
+            <p class="text-sm text-gray-500 mb-1">主辦單位: <span class="font-semibold text-purple-600">奇美醫院教學部</span></p>
+            <p class="text-sm text-gray-500 mb-1">聯絡人: <span class="font-semibold text-purple-600">陳大頭</span></p>
+            <p class="text-sm text-gray-500 flex items-center justify-center">
+                <span class="mr-1 text-base">📞</span> 聯繫電話: 
+                <a href="tel:06-281-2811,57112233" class="text-purple-600 hover:text-purple-800 ml-1 transition">06-281-2811分機57112233</a>
+            </p>
+        </footer>
+
+    </div>
+
+    <script>
+        // *** IMPORTANT: 請將此變數替換為您部署 Apps Script 獲得的實際網址 ***
+        // 已使用您提供的識別碼組成完整網址。
+        const APPSSCRIPT_URL = 'https://script.google.com/macros/s/AKfycbyhh_wYWn1AWpAyWfaJNSxlKgrR2KIZOm9TV4VyxTxhFm5eeGwL8_EMyQiqRnzfgSEj/exec'; 
+
+        const successModal = document.getElementById('successMessage');
+        const registrationForm = document.getElementById('registrationForm');
+
+        // Helper function to show the modal (for success or error)
+        function showModal(isSuccess, message) {
+            const modalTitle = successModal.querySelector('h3');
+            const modalEmoji = successModal.querySelector('span');
+            const modalBody = successModal.querySelector('p');
+            const modalButton = successModal.querySelector('button');
+
+            // Reset classes
+            modalTitle.classList.remove('text-red-600', 'text-green-600');
+            modalButton.classList.remove('bg-red-500', 'hover:bg-red-600', 'bg-green-500', 'hover:bg-green-600');
+
+            if (isSuccess) {
+                modalEmoji.textContent = '🎉';
+                modalTitle.textContent = '報名成功！';
+                modalTitle.classList.add('text-green-600');
+                modalButton.classList.add('bg-green-500', 'hover:bg-green-600');
+                modalBody.textContent = '感謝您的報名，資料已成功送出！期待在工作坊與您相見！';
+            } else {
+                modalEmoji.textContent = '❌';
+                modalTitle.textContent = '報名失敗！';
+                modalTitle.classList.add('text-red-600');
+                modalButton.classList.add('bg-red-500', 'hover:bg-red-600');
+                modalBody.textContent = `送出資料時發生錯誤：${message}。請確認 Apps Script 已正確部署並具有正確權限。`;
+            }
+
+            successModal.classList.remove('hidden');
+            successModal.classList.add('flex');
+        }
+
+        // Helper function to hide the modal (Globally accessible via onclick in HTML)
+        window.hideModal = function() {
+            successModal.classList.add('hidden');
+            successModal.classList.remove('flex');
+        }
+
+        registrationForm.addEventListener('submit', async function(event) {
+            event.preventDefault(); // 阻止表單預設提交行為
+            
+            const submitButton = event.submitter;
+            submitButton.disabled = true;
+            submitButton.innerHTML = '正在提交... ⏳'; // 更新按鈕狀態
+
+            const formData = new FormData(registrationForm);
+            
+            // 將表單資料轉換為 URL-encoded 格式，Apps Script 的 doPost 函數可以自動解析
+            const params = new URLSearchParams(formData);
+
+            try {
+                const response = await fetch(APPSSCRIPT_URL, {
+                    method: 'POST',
+                    headers: {
+                        // 使用 x-www-form-urlencoded 來匹配 Apps Script 的 e.parameter 結構
+                        'Content-Type': 'application/x-www-form-urlencoded'
+                    },
+                    body: params.toString()
+                });
+
+                // 嘗試解析 JSON 回應
+                const result = await response.json();
+
+                if (result.result === 'success') {
+                    showModal(true, result.message);
+                    registrationForm.reset();
+                } else {
+                    // Apps Script 返回的錯誤訊息
+                    showModal(false, result.message || '伺服器返回錯誤，但無詳細訊息。');
+                }
+                
+            } catch (error) {
+                console.error('Submission Network Error:', error);
+                // 處理網路或 JSON 解析錯誤
+                showModal(false, error.message || '無法連線到 Apps Script 服務，請檢查網路或網址是否正確。');
+            } finally {
+                // 無論成功或失敗，都恢復按鈕狀態
+                submitButton.disabled = false;
+                submitButton.innerHTML = '<span class="text-2xl mr-2">✅</span> 提交報名表單 (Submit Registration)';
+            }
+        });
+    </script>
+
+</body>
+</html>
